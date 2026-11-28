@@ -303,6 +303,9 @@ function send_mail(string $to, string $subject, string $body, ?string $replyTo =
     if ($to === '') {
         return false;
     }
+    if ($smtp = smtp_config()) {
+        return smtp_send($smtp, (string) setting('site')['title'], $to, $subject, $body, $replyTo);
+    }
     $from = 'nao-responda@' . preg_replace('/^www\./', '', parse_url(base_url(), PHP_URL_HOST) ?: 'localhost');
     $headers = [
         'From: ' . setting('site')['title'] . ' <' . $from . '>',

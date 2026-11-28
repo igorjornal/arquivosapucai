@@ -455,7 +455,8 @@ function save_settings_screen(): void
         if ($sent) {
             flash('success', 'E-mail de teste enviado para ' . implode(', ', $sent) . '. Confira a caixa de entrada e o spam nos próximos minutos.');
         } else {
-            flash('error', 'O servidor não conseguiu enviar o e-mail de teste (ou nenhum e-mail está preenchido).');
+            $why = smtp_config() && smtp_last_error() !== '' ? ' Motivo: ' . smtp_last_error() . '.' : '';
+            flash('error', 'O servidor não conseguiu enviar o e-mail de teste (ou nenhum e-mail está preenchido).' . $why);
         }
         redirect('/admin/configuracoes#g-avisos');
     }

@@ -18,6 +18,7 @@ ini_set('display_errors', config('debug') ? '1' : '0');
 mb_internal_encoding('UTF-8');
 
 require ROOT . '/app/helpers.php';
+require ROOT . '/app/mailer.php';
 require ROOT . '/app/db.php';
 require ROOT . '/app/settings.php';
 require ROOT . '/app/auth.php';

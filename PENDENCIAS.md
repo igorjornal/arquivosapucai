@@ -44,7 +44,11 @@ O site novo está em https://arquivosapucai.com.br (domínio trocado pelo assist
 - [ ] Igor quer o www como principal: trocar base_url para https://www.arquivosapucai.com.br e redirecionar quem entrar sem www para o com www (.htaccess). Conferir antes se a Hostinger já força HTTPS, para não duplicar regra.
 - [x] Google Search Console (28/11): propriedade de Domínio verificada por registro TXT na Hostinger (NUNCA apagar esse TXT) e sitemap https://arquivosapucai.com.br/sitemap.xml enviado (24 páginas encontradas).
 - [x] www: decidido manter o endereço sem www como principal (o www já leva para ele).
-- [ ] FileZilla: pegar os novos dados de conexão em hPanel → Contas FTP (o endereço mudou com o domínio).
+- [x] FileZilla reconectado com os dados novos (28/11).
+- [ ] **Avisos no spam (decisão do Igor em 28/11: deixar como está por enquanto; os e-mails chegam, só que no spam, e as mensagens ficam em Painel → Mensagens).** Já feito: caixa site@arquivosapucai.com.br criada na Hostinger (sem custo) e o site já sabe enviar por SMTP (atualização 14, aplicada), mas ainda NÃO configurado. Ideias para quando o Igor quiser, sem mexer em código:
+  - criar em Configurações um quadro "E-mail de envio" (e-mail, senha, servidor smtp.hostinger.com, porta 465) para o Igor preencher pelo painel, em vez de editar o config.php;
+  - adicionar o registro SPF no DNS (TXT, nome @), do mesmo jeito do registro do Google. Conferir antes o valor certo para a Hostinger.
+- [ ] **Senha do banco:** adiada. O banco u432744279_novophp não aparece em hPanel → Bancos de Dados do arquivosapucai.com.br depois da troca de domínio (o site funciona normalmente). Antes de trocar a senha, perguntar ao assistente da Hostinger onde o banco aparece agora; não clicar em "Criar" nem em "Associar" sem confirmar.
 
 ## A resolver
 - [ ] **SSL (cadeado) do subdomínio de teste.** Pedir ao suporte da Hostinger que ative o SSL de `novo.arquivosapucai.com.br`. Depois de ativo:

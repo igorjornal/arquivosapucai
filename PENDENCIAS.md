@@ -50,6 +50,9 @@ O site novo está em https://arquivosapucai.com.br (domínio trocado pelo assist
   - adicionar o registro SPF no DNS (TXT, nome @), do mesmo jeito do registro do Google. Conferir antes o valor certo para a Hostinger.
 - [ ] **Senha do banco:** adiada. O banco u432744279_novophp não aparece em hPanel → Bancos de Dados do arquivosapucai.com.br depois da troca de domínio (o site funciona normalmente). Antes de trocar a senha, perguntar ao assistente da Hostinger onde o banco aparece agora; não clicar em "Criar" nem em "Associar" sem confirmar.
 
+## Próxima rodada (coletando; só anotar)
+1. Barra de cookies: o botão "Aceito" some porque a barra usa as cores do rodapé (que o Igor deixou limão) e o botão usa a cor do botão principal (também limão). Dar à barra cores próprias em Configurações, junto do texto dos cookies (fundo, texto, fundo e texto do botão), começando com fundo escuro e botão limão, para o botão sempre aparecer.
+
 ## A resolver
 - [ ] **SSL (cadeado) do subdomínio de teste.** Pedir ao suporte da Hostinger que ative o SSL de `novo.arquivosapucai.com.br`. Depois de ativo:
   - tirar o `#` das duas linhas de HTTPS no `.htaccess`;

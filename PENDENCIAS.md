@@ -52,6 +52,7 @@ O site novo está em https://arquivosapucai.com.br (domínio trocado pelo assist
 
 ## Próxima rodada (coletando; só anotar)
 1. Barra de cookies: o botão "Aceito" some porque a barra usa as cores do rodapé (que o Igor deixou limão) e o botão usa a cor do botão principal (também limão). Dar à barra cores próprias em Configurações, junto do texto dos cookies (fundo, texto, fundo e texto do botão), começando com fundo escuro e botão limão, para o botão sempre aparecer.
+2. Contagem de leituras dos posts (+1 por visita, feita pelo próprio site em app/public.php): não contar quem está logado no painel (o Igor e os autores) nem robôs (Google e outros buscadores, que passam sem guardar sessão e somam +1 a cada passada). Explicar no painel que é diferente do Google Analytics (que só conta quem aceita os cookies).
 
 ## A resolver
 - [ ] **SSL (cadeado) do subdomínio de teste.** Pedir ao suporte da Hostinger que ative o SSL de `novo.arquivosapucai.com.br`. Depois de ativo:
